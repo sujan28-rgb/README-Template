@@ -1,3 +1,9 @@
+![README Template](repo-cover.svg)
+
+[Copy the blank starter](BLANK_README.md) · [Browse issue templates](.github/ISSUE_TEMPLATE) · [Original project by Othneil Drew](https://github.com/othneildrew/Best-README-Template)
+
+---
+
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
 <!--
